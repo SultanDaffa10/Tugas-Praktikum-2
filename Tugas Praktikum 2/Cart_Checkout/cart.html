@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart</title>
+    <link rel="stylesheet" href="style.css"
+
+</head>
+<body>
+    <h2>Plainly.id</h2>
+    <nav>
+        <a href="#">Category 1</a> |
+      <a href="#">Category 2</a> |
+      <a href="#">Category 3</a> |
+      <a href="#">Cart (1)</a>
+    </nav>
+  </header>
+ 
+  <div class="cart-container">
+    <table>
+      <tr>
+        <th>Item</th>
+        <th>Price</th>
+        <th>Quantity</th>
+      </tr>
+      <tr>
+        <td><img src="https://via.placeholder.com/50" alt="T-shirt"> T-Shirt (Size: Small)</td>
+        <td>$20.00</td>
+        <td><input type="number" value="1" min="1" style="width:50px;"></td>
+      </tr>
+      <tr>
+        <td colspan="2" style="text-align:right;"><b>Subtotal:</b></td>
+        <td>$20.00</td>
+      </tr>
+    </table>
+    
+    <div class="summary">
+      <h3>Summary (1 item)</h3>
+      <p>Subtotal: $20.00</p>
+      <p>Shipping: -</p>
+      <p>Est. Taxes: -</p>
+      <hr>
+      <p><b>Total: $20.00</b></p>
+      <button class="btn" onclick="window.location.href='checkout.html'">Checkout</button>
+    </div>
+  </div>
+
+  <footer>
+    <p>Stay in Touch! Join our Newsletter:</p>
+    <input type="email" placeholder="Enter Email"> 
+    <button>Subscribe</button>
+  </footer>
+
+</body>
+</html>
